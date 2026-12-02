@@ -10,7 +10,7 @@
 
 **A desktop app for Windows that runs a team of real Claude Code sessions.**
 
-[![GitHub: read the documentation](https://img.shields.io/badge/GitHub-Read_the_documentation-1F5FD6?style=flat-square&logo=github&logoColor=white&labelColor=161616)](https://github.com/skipper-organisation/skipper) [![Discord: join the chat](https://img.shields.io/badge/Discord-Join_the_chat-1F5FD6?style=flat-square&logo=discord&logoColor=white&labelColor=161616)](https://discord.gg/9kggrpKCvQ) [![X: follow @Skipper_OS](https://img.shields.io/badge/X-Follow_@Skipper__OS-1F5FD6?style=flat-square&logo=x&logoColor=white&labelColor=161616)](https://x.com/Skipper_OS)
+[![GitHub: read the documentation](https://img.shields.io/badge/GitHub-Read_the_documentation-1F5FD6?style=flat-square&logo=github&logoColor=white&labelColor=161616)](https://github.com/skipper-organisation/skipper) [![Discord: join the chat](https://img.shields.io/badge/Discord-Join_the_chat-1F5FD6?style=flat-square&logo=discord&logoColor=white&labelColor=161616)](https://discord.gg/9kggrpKCvQ) [![X: follow @Skipper_OS](https://img.shields.io/badge/-Follow_@Skipper__OS-1F5FD6?style=flat-square&logo=x&logoColor=white&labelColor=161616)](https://x.com/Skipper_OS)
 
 The documentation is public. The source code and the first release follow in the same repository.
 
