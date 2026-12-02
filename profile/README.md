@@ -10,7 +10,7 @@
 
 **A desktop app for Windows that runs a team of real Claude Code sessions.**
 
-[![Read the documentation](https://img.shields.io/badge/Read-the_documentation-1F5FD6?style=flat-square&labelColor=161616)](https://github.com/skipper-organisation/skipper) [![Join the chat](https://img.shields.io/badge/Join-the_chat-1F5FD6?style=flat-square&labelColor=161616)](https://discord.gg/9kggrpKCvQ) [![Follow the progress](https://img.shields.io/badge/Follow-the_progress-1F5FD6?style=flat-square&labelColor=161616)](https://x.com/Skipper_OS)
+[![GitHub: read the documentation](https://img.shields.io/badge/GitHub-Read_the_documentation-1F5FD6?style=flat-square&logo=github&logoColor=white&labelColor=161616)](https://github.com/skipper-organisation/skipper) [![Discord: join the chat](https://img.shields.io/badge/Discord-Join_the_chat-1F5FD6?style=flat-square&logo=discord&logoColor=white&labelColor=161616)](https://discord.gg/9kggrpKCvQ) [![X: follow @Skipper_OS](https://img.shields.io/badge/X-Follow_@Skipper__OS-1F5FD6?style=flat-square&logo=x&logoColor=white&labelColor=161616)](https://x.com/Skipper_OS)
 
 The documentation is public. The source code and the first release follow in the same repository.
 
@@ -35,10 +35,10 @@ You give an order. A team of roles plans it, builds it, checks it and merges it.
 
 ## Follow or help
 
-- **Read** the documentation in the [Skipper repository](https://github.com/skipper-organisation/skipper).
-- **Report** a finding or give feedback in the repository's [issues](https://github.com/skipper-organisation/skipper/issues), through the form that fits.
-- **Talk** with others in the [chat](https://discord.gg/9kggrpKCvQ). It is a public community server, not a support line.
-- **Follow** the [progress](https://x.com/Skipper_OS): news about the project.
+- **Read** the documentation on GitHub, in the [Skipper repository](https://github.com/skipper-organisation/skipper).
+- **Report** a finding or give feedback on GitHub, in the repository's [issues](https://github.com/skipper-organisation/skipper/issues), through the form that fits.
+- **Talk** with others on Discord, in the [Skipper server](https://discord.gg/9kggrpKCvQ). It is a public community server, not a support line.
+- **Follow** the progress on X, at [@Skipper_OS](https://x.com/Skipper_OS): news about the project.
 
 Everyone who takes part follows the [code of conduct](https://github.com/skipper-organisation/skipper/blob/HEAD/CODE_OF_CONDUCT.md). A security problem goes through the [security policy](https://github.com/skipper-organisation/skipper/blob/HEAD/SECURITY.md), never into a public place. Never post credentials, tokens, session transcripts or personal data in any of these places, your own included.
 
