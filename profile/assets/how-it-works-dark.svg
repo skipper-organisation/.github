@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="band-title band-desc">
   <title id="band-title">How Skipper works</title>
-  <desc id="band-desc">A route line starts at a blue dot at the lower left, labeled Your order. It runs right past a stop labeled A team of roles, on one board, bends up through an S, runs right past a stop labeled One delivery, and ends at a light dot at the upper right, labeled You accept it once.</desc>
+  <desc id="band-desc">A route line starts at a blue dot at the lower left, labeled Your order. It runs right past a stop labeled A team of roles, on one board, bends up through an S, runs right past a stop labeled Finished tasks, and ends at a light dot at the upper right, labeled You accept each one.</desc>
   <rect width="1280" height="380" rx="20" fill="#161616"/>
   <rect x="1" y="1" width="1278" height="378" rx="19" fill="none" stroke="#2E2E2E" stroke-width="2"/>
   <path d="M1144 112H640A50 40 0 0 0 640 192A50 40 0 0 1 640 272H140" fill="none" stroke="#F2F2F2" stroke-width="16" stroke-linecap="round"/>
@@ -12,7 +12,7 @@
     <text x="88" y="330" font-size="30" font-weight="600" fill="#F2F2F2">Your order</text>
     <text x="280" y="204" font-size="30" font-weight="600" fill="#F2F2F2">A team of roles</text>
     <text x="280" y="238" font-size="26" font-weight="400" fill="#C8C8C8">on one board</text>
-    <text x="784" y="170" font-size="30" font-weight="600" fill="#F2F2F2">One delivery</text>
-    <text x="1188" y="76" font-size="30" font-weight="600" fill="#F2F2F2" text-anchor="end">You accept it once</text>
+    <text x="784" y="170" font-size="30" font-weight="600" fill="#F2F2F2">Finished tasks</text>
+    <text x="1188" y="76" font-size="30" font-weight="600" fill="#F2F2F2" text-anchor="end">You accept each one</text>
   </g>
 </svg>

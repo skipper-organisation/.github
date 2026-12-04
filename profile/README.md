@@ -21,16 +21,16 @@ The documentation is public. The source code and the first release follow in the
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/how-it-works-light.svg">
-  <img src="assets/how-it-works-dark.svg" alt="How Skipper works, drawn as a route. A line starts at a blue dot at the lower left, labeled Your order. It runs past a stop labeled A team of roles, on one board, bends up through an S, runs past a stop labeled One delivery, and ends at a dot at the upper right, labeled You accept it once." width="100%">
+  <img src="assets/how-it-works-dark.svg" alt="How Skipper works, drawn as a route. A line starts at a blue dot at the lower left, labeled Your order. It runs past a stop labeled A team of roles, on one board, bends up through an S, runs past a stop labeled Finished tasks, and ends at a dot at the upper right, labeled You accept each one." width="100%">
 </picture>
 
-You give an order. A team of roles plans it, builds it, checks it and merges it. You get one delivery, and you accept it once. Tasks, reports, questions and objections go through one shared board, kept as plain files.
+You give an order. A team of roles builds it, checks it and merges it. You take each finished task into your project with one click. Tasks, reports, questions and objections go through one shared board, kept as plain files.
 
 ## What Skipper does
 
 - **Roles are real sessions.** Every role is a real Claude Code session. No role needs a terminal.
 - **Roles leave before a limit.** Skipper watches your accounts' usage limits. It moves roles off a nearly full account before its limit, one after another, and parks a role that has nowhere to go.
-- **You stay in charge.** Skipper leaves money, publishing, signing in, rights and the acceptance of a delivery to you. A message from a role never counts as a yes.
+- **You stay in charge.** Skipper leaves money, publishing, signing in, rights and the acceptance of finished work to you. A message from a role never counts as a yes.
 - **On your PC, with your rights.** Skipper calls no model itself: every model call runs through your own Claude Code. It has no server, no account and no telemetry. It puts no protective box around a role: a role runs with your own Windows rights.
 
 ## Follow or help
