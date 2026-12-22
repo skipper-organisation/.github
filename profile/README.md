@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skipper-mark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/skipper-mark-light.svg">
-  <img src="assets/skipper-mark-dark.svg" alt="Skipper logo: an S-shaped route line from a blue start dot at the lower left to a goal dot at the upper right." width="120" height="120">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/skipper-mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/skipper-mark-light.svg">
+  <img src="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/skipper-mark-dark.svg" alt="Skipper logo: an S-shaped route line from a blue start dot at the lower left to a goal dot at the upper right." width="120" height="120">
 </picture>
 
 <h1>Skipper</h1>
@@ -19,9 +19,9 @@ The documentation is public. The source code and the first release follow in the
 ## How it works
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/how-it-works-light.svg">
-  <img src="assets/how-it-works-dark.svg" alt="How Skipper works, drawn as a route. A line starts at a blue dot at the lower left, labeled Your order. It runs past a stop labeled A team of roles, on one board, bends up through an S, runs past a stop labeled Finished tasks, and ends at a dot at the upper right, labeled You accept each one." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/how-it-works-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/how-it-works-light.svg">
+  <img src="https://raw.githubusercontent.com/skipper-organisation/.github/main/profile/assets/how-it-works-dark.svg" alt="How Skipper works, drawn as a route. A line starts at a blue dot at the lower left, labeled Your order. It runs past a stop labeled A team of roles, on one board, bends up through an S, runs past a stop labeled Finished tasks, and ends at a dot at the upper right, labeled You accept each one." width="100%">
 </picture>
 
 You give an order. A team of roles builds it, checks it and merges it. You take each finished task into your project with one click. Tasks, reports, questions and objections go through one shared board, kept as plain files.
